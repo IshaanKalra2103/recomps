@@ -1,0 +1,21 @@
+# Build outputs and anything generated from game files - never commit these.
+build/
+dist/
+generated/
+*.app
+*.log
+__pycache__/
+.venv/
+.DS_Store
+
+# Game files, in case one is copied in by accident.
+*.exe
+*.dll
+*.xex
+*.xbe
+*.iso
+*.7z
+*.upk
+*.bik
+*.pak
+game-files/

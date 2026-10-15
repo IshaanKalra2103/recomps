@@ -1,0 +1,3 @@
+[submodule "ports/edge-of-time"]
+	path = ports/edge-of-time
+	url = https://github.com/goliathret/EdgeOfTimeRecomp
