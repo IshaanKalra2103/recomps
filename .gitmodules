@@ -1,3 +1,6 @@
 [submodule "ports/edge-of-time"]
 	path = ports/edge-of-time
 	url = https://github.com/goliathret/EdgeOfTimeRecomp
+[submodule "ports/dreamfall"]
+	path = ports/dreamfall
+	url = https://github.com/ivan-nekrasov/dreamfall-recomp

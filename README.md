@@ -13,6 +13,7 @@ Macs.
 | Game | Original platform | Mac | Project | Made by |
 |---|---|---|---|---|
 | Deadpool (2013) | PC, x86 · UE3 · D3D9 | Native arm64 + Metal | [`ports/deadpool`](ports/deadpool) | [Ishaan Kalra](https://github.com/IshaanKalra2103) |
+| Dreamfall: The Longest Journey (2006) | PC, x86 · Shark 3D · D3D9 | Native arm64 + Metal | [ivan-nekrasov/dreamfall-recomp](https://github.com/ivan-nekrasov/dreamfall-recomp) · [`ports/dreamfall`](ports/dreamfall) | [Ivan Nekrasov](https://github.com/ivan-nekrasov), built on [recomp-kit](https://github.com/veritr1x/recomp-kit) |
 | Spider-Man: Edge of Time | Xbox 360 | Yes (via MoltenVK) | [goliathret/EdgeOfTimeRecomp](https://github.com/goliathret/EdgeOfTimeRecomp) · [`ports/edge-of-time`](ports/edge-of-time) | [Graine25](https://github.com/Graine25) and the [EdgeOfTimeRecompiled contributors](https://github.com/goliathret/EdgeOfTimeRecomp#credits), built on the [ReXGlue SDK](https://github.com/rexglue/rexglue-sdk) |
 
 Projects made elsewhere are linked as git submodules under `ports/` (a pointer to the author's own
